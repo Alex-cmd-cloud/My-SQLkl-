@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var username =prompt("Enter your name");
+        var age = parseInt(prompt("Enter your age"));
+        obj();
+        function obj(){
+            const person = {
+                Name : username,
+                Age:age,
+                Skill:["python","C","C++"],
+                Address:{
+                    city:"villupuram",
+                    pincode:600122,
+                    Street:"ponniyamman"
+                },
+                Welcome:function(){
+                    document.writeln(`welcome ${this.Name} you are  ${this.Age} year old`);
+                }
+            }
+            person.Welcome();
+            document.writeln(person.Address.Pin+"<br>");
+            
+
+            document.writeln(Object.keys(person.Address)+"<br>");
+            document.writeln(Object.values(person.Address)+"<br>");
+            document.writeln(Object.entries(person.Address)+"<br>");
+
+            for(var add of Object.values(person.Address)){
+                document.writeln(add+"<br>");
+            }
+
+        }
+    </script>
+</body>
+</html>
